@@ -1,0 +1,3 @@
+QMAKE_INCDIR_OPENWNN = C:/qt/qt-everywhere-src-6.7.2/qtvirtualkeyboard/src/plugins/openwnn/3rdparty/openwnn/wnnEngine/include C:/qt/build-static/qtbase/src/corelib C:/qt/build-static/qtbase/include/QtCore/6.7.2 C:/qt/build-static/qtbase/include/QtCore/6.7.2/QtCore C:/qt/build-static/qtbase/include C:/qt/build-static/qtbase/include/QtCore C:/qt/qt-everywhere-src-6.7.2/qtbase/mkspecs/win32-msvc C:/qt/build-static/qtbase/include
+QMAKE_DEFINES_OPENWNN = HAVE_OPENWNN QT_CORE_LIB WIN32 _ENABLE_EXTENDED_ALIGNED_STORAGE WIN64 _WIN64 UNICODE _UNICODE
+QMAKE_LIBS_OPENWNN = $$[QT_INSTALL_LIBS/get]/Qt6BundledOpenwnn.lib
